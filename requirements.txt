@@ -15,6 +15,8 @@ scikit-learn
 matplotlib
 scipy
 openai
+#qdrant-client>=1.10
+qdrant-client
 
 --extra-index-url https://download.pytorch.org/whl/cu130
 torch==2.14.1
